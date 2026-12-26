@@ -1,4 +1,28 @@
-# GitHub Repository Bootstrap
+# RenewableEnergySettlementMesh
+
+**Status: candidate — product readiness is deferred.**
+
+RenewableEnergySettlementMesh is a proposed infrastructure concept for coordinating renewable-energy transactions, counterparties, certificates or energy attributes, and auditable settlement evidence. Its primary product form—exchange, registry, marketplace, or settlement infrastructure—has not yet been selected or validated.
+
+This repository is a prepared engineering foundation only. It does not execute trades, operate a certificate registry, transfer energy attributes, calculate settlement obligations, reconcile payments, or provide market access. No market operator, counterparties, authoritative registry, legal framework, financial institution, or production integration is connected.
+
+## Product readiness boundary
+
+Product implementation remains deferred until the project has:
+- A named accountable owner and direct evidence for distinct market participants, buyers, and validated workflows.
+- A selected market model, roles, eligibility rules, transaction lifecycle, finality semantics, and dispute process.
+- Jurisdiction-by-jurisdiction legal/regulatory analysis for energy trading, certificates/attributes, market operation, payments, and financial services.
+- Authoritative registry/source integrations and verified rights to access, store, reconcile, and redistribute certificate/attribute data.
+- Defined settlement assets, currencies, precision, fees, taxes, counterparties, reconciliation rules, correction handling, and segregation of duties.
+- Strong authorization, tenant isolation, transaction idempotency, audit trails, provenance, approvals, fraud controls, security, and operational resilience.
+- Representative permissioned fixtures, independently reconciled expected results, failure/reversal cases, reproducible tests, and security testing.
+- Evidence of non-overlap with shared workflow, connector, optimization, pricing, AI-evaluation, and financial-reconciliation capabilities, plus an approved distribution and naming strategy.
+
+**Naming status:** RenewableEnergySettlementMesh is provisional and not legally or commercially cleared.
+
+Do not use this repository to execute trades, issue/transfer certificates, move funds, or make settlement claims. No regulatory authorization, market participation, financial accuracy, or settlement finality is claimed.
+
+---
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
